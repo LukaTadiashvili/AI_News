@@ -515,109 +515,19 @@
   "77c6af09d163": "2026-12-02T03:22:05.284766+04:00",
   "4fc50b50b28b": "2026-12-02T03:22:05.284766+04:00",
   "44738ba91247": "2026-12-02T03:22:05.284766+04:00",
-  "b49a01df0bd9": "2026-12-02T03:22:05.284766+04:00"
+  "b49a01df0bd9": "2026-12-02T03:22:05.284766+04:00",
+  "2819570a3e9b": "2026-12-03T08:30:56.605219+04:00",
+  "892a2edf6cda": "2026-12-03T08:30:56.605219+04:00",
+  "290da81c6ffa": "2026-12-03T08:30:56.605219+04:00",
+  "91ff44ab628c": "2026-12-03T08:30:56.605219+04:00",
+  "ea3a31222599": "2026-12-03T08:30:56.605219+04:00",
+  "173ac77b2912": "2026-12-03T08:30:56.605219+04:00",
+  "f17c7a79d02e": "2026-12-03T08:30:56.605219+04:00",
+  "0b1bbe216bc5": "2026-12-03T08:30:56.605219+04:00"
  },
  "pending_big": [],
- "last_community_fetch": "2026-12-02T03:22:05.284766+04:00",
- "pending_summaries": [
-  {
-   "cand": {
-    "id": "df7978377c0c",
-    "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-    "title": "Research Voxtral Transcribe 3: Under the hood. Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 langua",
-    "snippet": "Research Voxtral Transcribe 3: Under the hood. Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience. December 1, 2026 By Mistral",
-    "source": "Mistral",
-    "section": "news",
-    "company": "Mistral",
-    "product": null,
-    "press": false,
-    "published": null,
-    "score": null
-   },
-   "decision": {
-    "id": "df7978377c0c",
-    "keep": true,
-    "importance": 8,
-    "big": false,
-    "category": "models",
-    "topic": "",
-    "duplicate_of": null
-   }
-  },
-  {
-   "cand": {
-    "id": "4c2f3d837df9",
-    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-    "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and",
-    "snippet": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, 2026 By Mistral",
-    "source": "Mistral",
-    "section": "news",
-    "company": "Mistral",
-    "product": null,
-    "press": false,
-    "published": null,
-    "score": null
-   },
-   "decision": {
-    "id": "4c2f3d837df9",
-    "keep": true,
-    "importance": 8,
-    "big": false,
-    "category": "models",
-    "topic": "",
-    "duplicate_of": null
-   }
-  },
-  {
-   "cand": {
-    "id": "33cf1593c0e6",
-    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-    "title": "Claude Code 2.1.334",
-    "snippet": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages Added placement: \"full\" and Client autoFocus so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start Added cacheWrite5m , cacheWrite1h and, for Haiku 5.5, longPrompt to modelPricing , and cache_write_5m , cache_write_1h , long_prompt to gateway pricing.overrides ; old keys still work Added folder-level REVIEW.md support to /code-review : local reviews also follow REVIEW.md files in folders above a committed change Gateway: Added claude gateway --config <file> --check config to check a config file without starting, and a start now reports a bad managed policy before it connects to Postgres Fixed requests failing with thinking turned off on models that don't accept turning it off: Claude Code now resends without that setting, so the model may think on those requests Fixed sessions with an mTLS client certificate switching to expired or unusable certificate files on disk after a single temporary HTTP 400 certificate error Fixed worktrees starting from the wrong branch or local HEAD after Claude moved into another repository, and with --worktree in some bare repositories whose default branch isn't main Fixed resuming an unchanged worktree dropping an unpushed commit that only its branch still had Fixed a plugin's SessionStart hook being skipped in terminal and background sessions when the plugin finished loading after the session started; a mod on that event can now hear it twice Fixed plugins enabled through --settings or user settings not loading on the second start of a new machine, including resumed and background sessions Fixed sessions stuck behind a gateway that rewrites API errors: an unknown 400 or 422 is silently resent, then without earlier thinking; CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE=1 turns it off Fixed needless auto-compaction, or a false \"Prompt is too long\" error, after a response hit the output token limit before it wrote any text Fixed a session failing on every request after Claude called a tool with an input that is not an object Fixed most cases of Claude Code exiting when a session holds a message it can't display: that message now shows a placeholder Fixed /context drawing the compact buffer as used space when auto-compact is off Fixed /ide and auto-connect not finding the editor on Linux hosts with no ps installed Fixed the computer use permissions panel: it now updates as you grant each permission, names your terminal, and opens one window for Accessibility Fixed Claude asking which design system to use for every deck or design after you turned your organization's default design system off for yourself macOS: Fixed git failing certificate checks in sandboxed commands when a corporate CA is trusted through the keychain or NODE_EXTRA_CA_CERTS Fixed /compact and auto-compact sometimes keeping the model's draft notes in front of the conversation summary Self-hosted runner: Fixed a runner or orchestrator hanging forever on a call that never finishes, and a stopped runner staying alive: each call now ends after 60 seconds by default Fixed prompt.attachment hooks not being asked again on resume after their plugin was updated Fixed a failing telemetry collector or signal on the Claude apps gateway dropping exports to other collectors and signals and repeatedly delaying model requests Fixed claude plugin update not saying that a plugin's npm or bun packages could not be installed when the plugin is a folder of its marketplace's repository Fixed OTLP/HTTP exports in Claude Desktop sessions still sending an expired sign-in token after the token was renewed Fixed /design-sync showing no component previews for Storybooks that use CSF factories ( preview.meta , meta.story ) Remote Control: Fixed it turning back on by itself after you switched it off in /config while it showed a sign-in failure Fixed the PowerShell permission prompt showing thousands of characters of encoded text when PowerShell couldn't be started Fixed /design-sync refusing to run in a signed-in session after a Claude Code process of this version or later ran on the same machine with an API key Fixed Remote Control and self-hosted runner sessions exiting when a message from their host arrived in two parts Fixed @-mentions picked from the menu finding no agent when the agent's name contains \"agent-\" Fixed /cd not loading the new folder's CLAUDE.md after entering and leaving a worktree Fixed claude -p --resume failing with no message for a session title that contains a colon Fixed claude purge reporting success when the history file is a symlin",
-    "source": "Claude Code",
-    "section": "news",
-    "company": "Anthropic",
-    "product": "Claude Code",
-    "press": false,
-    "published": "2026-12-01T22:12:28+00:00",
-    "score": null,
-    "version": "2.1.334"
-   },
-   "decision": {
-    "id": "33cf1593c0e6",
-    "keep": true,
-    "importance": 7,
-    "big": false,
-    "category": "tools",
-    "topic": "",
-    "duplicate_of": null
-   }
-  },
-  {
-   "cand": {
-    "id": "bb5e70027525",
-    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "snippet": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "source": "TechCrunch AI",
-    "section": "news",
-    "company": null,
-    "product": null,
-    "press": true,
-    "published": "2026-12-01T17:45:00+00:00",
-    "score": null
-   },
-   "decision": {
-    "id": "bb5e70027525",
-    "keep": true,
-    "importance": 7,
-    "big": false,
-    "category": "models",
-    "topic": "",
-    "duplicate_of": null
-   }
-  }
- ],
+ "last_community_fetch": "2026-12-03T08:30:56.605219+04:00",
+ "pending_summaries": [],
  "bootstrapped": true,
  "last_digest_date": "2026-11-30",
  "last_digest_at": "2026-11-30T20:26:47.369338+04:00"

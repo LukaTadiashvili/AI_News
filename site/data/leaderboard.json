@@ -1,5 +1,16 @@
 [
  {
+  "name": "Ergo",
+  "company": "Amazon",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "გრძელვადიანი აგენტური დავალებები და კოდირება",
+  "access_ka": "AWS და ღია წონები",
+  "released": "2026-12-03",
+  "item": "bb5e70027525"
+ },
+ {
   "name": "GPT-6",
   "company": "OpenAI",
   "context": "",
