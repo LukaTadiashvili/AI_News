@@ -1,5 +1,27 @@
 [
  {
+  "name": "Gemini Transcribe 1",
+  "company": "Google",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "გრძელი აუდიო ფაილების ზუსტი ტრანსკრიფცია და ტიტრების შექმნა",
+  "access_ka": "Gemini აპი, YouTube, Chrome",
+  "released": "2026-12-12",
+  "item": "d02666a7309a"
+ },
+ {
+  "name": "GPT-6.3 Astra",
+  "company": "OpenAI",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "რთული კოდირება, მონაცემთა ბიზნეს ანალიზი და მულტიმოდალური დავალებები",
+  "access_ka": "ChatGPT (Plus, Pro, Business) და API",
+  "released": "2026-12-12",
+  "item": "a0beaac744c1"
+ },
+ {
   "name": "Nano Banana 3",
   "company": "Google",
   "context": "",
