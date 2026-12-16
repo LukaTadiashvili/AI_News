@@ -1,5 +1,16 @@
 [
  {
+  "name": "Gemini Decision 2",
+  "company": "Google DeepMind",
+  "context": "256K",
+  "price_in": "$0.10",
+  "price_out": "$0",
+  "best_for_ka": "მრავალგვარი ფაილის (PDF, აუდიო, ვიდეო) სწრაფი შემოწმება და გადაწყვეტილების მიღება",
+  "access_ka": "Google AI Studio და Gemini for business",
+  "released": "2026-12-16",
+  "item": "547eb3e54a83"
+ },
+ {
   "name": "Gemini Transcribe 1",
   "company": "Google",
   "context": "",
