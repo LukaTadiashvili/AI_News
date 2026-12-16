@@ -1,5 +1,27 @@
 [
  {
+  "name": "Gemini Titanium",
+  "company": "Google",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "კიბერუსაფრთხოება, კოდის აუდიტი, პენტესტინგი და ხარვეზების აღმოჩენა",
+  "access_ka": "Fairwind Beacon პროგრამა (დამოწმებული პარტნიორები)",
+  "released": "2026-12-17",
+  "item": "6d1aade10c4e"
+ },
+ {
+  "name": "Gemini Live Duplex 1",
+  "company": "Google",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "რეალურ დროში ხმოვანი და ვიდეო კოლაბორაცია შეფერხების გარეშე",
+  "access_ka": "Google AI Studio, Live Interactions API",
+  "released": "2026-12-17",
+  "item": "057414f2b5dc"
+ },
+ {
   "name": "Gemini Decision 2",
   "company": "Google DeepMind",
   "context": "256K",
