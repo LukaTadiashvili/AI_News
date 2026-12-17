@@ -1,5 +1,27 @@
 [
  {
+  "name": "Muse Realtime Voice",
+  "company": "Meta",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "სწრაფი და დაბალფასიანი ხმოვანი ასისტენტების ჩაშენება აპლიკაციებში",
+  "access_ka": "Meta API",
+  "released": "2026-12-18",
+  "item": "6c5f962414b2"
+ },
+ {
+  "name": "Mistral 5 (Nano / Flash)",
+  "company": "Mistral",
+  "context": "",
+  "price_in": "$0.105 - $0.21",
+  "price_out": "$0.30 - $0.60",
+  "best_for_ka": "იაფი, სწრაფი და ლოკალურად გაშვებადი ამოცანები მაღალი უსაფრთხოებით",
+  "access_ka": "Hugging Face, OpenRouter და Mistral API",
+  "released": "2026-12-18",
+  "item": "329aa057841b"
+ },
+ {
   "name": "Gemini Titanium",
   "company": "Google",
   "context": "",
