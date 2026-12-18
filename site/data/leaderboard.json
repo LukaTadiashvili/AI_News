@@ -1,5 +1,16 @@
 [
  {
+  "name": "GPT-Live-1.2",
+  "company": "OpenAI",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "ხმოვანი და ვიდეო კომუნიკაცია რეალურ დროში",
+  "access_ka": "ChatGPT (Plus, Pro, Business, Enterprise) და OpenAI API",
+  "released": "2026-12-19",
+  "item": "3aeade938fba"
+ },
+ {
   "name": "Muse Realtime Voice",
   "company": "Meta",
   "context": "",
