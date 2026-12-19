@@ -1,5 +1,50 @@
 [
  {
+  "id": "909786c7698d",
+  "section": "community",
+  "category": "community",
+  "topic": "agents",
+  "importance": 7,
+  "big": false,
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "discussion": "",
+  "source": "GitHub Trending",
+  "domain": "github.com",
+  "company": "",
+  "product": "",
+  "version": "",
+  "published": "2026-12-19T23:26:47.157056+04:00",
+  "added": "2026-12-19T23:26:47.157056+04:00",
+  "score": 83,
+  "title_ka": "3,873-ზე მეტი მზა უნარი AI აგენტებისთვის (Claude Code და Codex)",
+  "title_en": "sickn33/agentic-awesome-skills",
+  "why_ka": "ყოველ ჯერზე გრძელი prompt-ების წერის ნაცვლად, შეგიძლია AI აგენტს მზა, სტანდარტიზებული უნარები ჩაუშენო.",
+  "use_ka": "Claude Code-ში შეგიძლია ჩაამატო მზა უნარები Excel-ის დატას გასაწმენდად ან Python სკრიპტების შესამოწმებლად, რომ ყოველ რეპორტზე ინსტრუქციის თავიდან წერა არ დაგჭირდეს.",
+  "tldr_ka": "Agentic Awesome Skills აერთიანებს 3,873-ზე მეტ მოდულურ უნარს AI კოდინგ-აგენტებისთვის. ხელსაწყო ეხმარება Claude Code-ს და Codex-ს, თავად აარჩიონ და შეასრულონ ამოცანები სტანდარტული წესებით.",
+  "details_ka": [
+   "AAS Core ბიბლიოთეკაში თითოეული უნარი აღწერილია ცალკე SKILL.md ფაილში. ლოკალური ინსტალაციის დროს Claude Code-ს ან Codex-ს შეუძლია კატალოგის დათვალიერება, საჭირო უნარის არჩევა და სტრუქტურის ვალიდაცია aas CLI-ით.",
+   "სისტემაში ერთი სტეკი მაქსიმუმ 128 უნარს იტევს. სანამ აგენტი ცვლილებებს დააყენებს, მომხმარებელს შეუძლია aas stack plan ბრძანებით გადახედოს გეგმას და უსაფრთხოდ მართოს პროცესი."
+  ],
+  "term": {
+   "word": "AI Skill (SKILL.md)",
+   "def_ka": "სტრუქტურირებული ინსტრუქციის ფაილი, რომელიც AI აგენტს ასწავლის კონკრეტული დავალების ნაბიჯ-ნაბიჯ შესრულებას."
+  },
+  "read_seconds": 40,
+  "built_ka": "შეიქმნა ღია ბიბლიოთეკა Agentic Awesome Skills, რომელიც AI აგენტებს 3,873-ზე მეტ მზა სამუშაო ინსტრუქციას (SKILL.md) ამატებს კონკრეტული ამოცანების გასაკეთებლად. სისტემა მუშაობს ლოკალურად Claude Code-თან ან Codex-თან ერთად.",
+  "tools": [
+   "Claude Code",
+   "Codex",
+   "GitHub CLI",
+   "AAS Core"
+  ],
+  "quote_ka": "თითოეული SKILL.md ფაილი აგენტს აძლევს განმეორებად გზას კონკრეტული ამოცანის შესასრულებლად.",
+  "steps_ka": [
+   "გახსენი GitHub-ზე sickn33/agentic-awesome-skills რეპოზიტორიუმი და გადახედე კატალოგს aaskills.tech-ზე.",
+   "გაუშვი AAS Core ლოკალურად Claude Code-ში ან დააყენე სასურველი skill პირდაპირ GitHub CLI-ით.",
+   "გამოიყენე aas stack validate და aas stack plan ბრძანებები, რათა აგენტის მიერ შერჩეული უნარები შეამოწმო."
+  ]
+ },
+ {
   "id": "673d1ec28202",
   "section": "news",
   "category": "tools",
