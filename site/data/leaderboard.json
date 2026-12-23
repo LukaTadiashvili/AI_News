@@ -1,5 +1,16 @@
 [
  {
+  "name": "GPT-Ada",
+  "company": "OpenAI",
+  "context": "",
+  "price_in": "",
+  "price_out": "",
+  "best_for_ka": "3D ანიმაციების, სცენების და რედაქტირებადი ვირტუალური სამყაროების შექმნა კოდით",
+  "access_ka": "OpenAI Voyager პროგრამის შერჩეული პარტნიორებისთვის",
+  "released": "2026-12-24",
+  "item": "47c8b3394061"
+ },
+ {
   "name": "GPT-Live-1.2",
   "company": "OpenAI",
   "context": "",
