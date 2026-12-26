@@ -1,5 +1,49 @@
 [
  {
+  "id": "7773ad411618",
+  "section": "community",
+  "category": "community",
+  "topic": "automation",
+  "importance": 6,
+  "big": false,
+  "url": "https://github.com/anthropics/claude-code-action",
+  "discussion": "",
+  "source": "GitHub Trending",
+  "domain": "github.com",
+  "company": "",
+  "product": "",
+  "version": "",
+  "published": "2026-12-26T15:22:51.150138+04:00",
+  "added": "2026-12-26T15:22:51.150138+04:00",
+  "score": 251,
+  "title_ka": "Anthropic-მა Claude Code-ის ოფიციალური GitHub Action გამოუშვა",
+  "title_en": "anthropics/claude-code-action",
+  "why_ka": "Claude Code უკვე პირდაპირ GitHub-ში ინტეგრირდება და რეპოზიტორიაში ცვლილებებს დამოუკიდებლად აკეთებს.",
+  "use_ka": "თუ გაყიდვების რეპორტინგისთვის Python-ის სკრიპტებს GitHub-ზე ინახავთ, Claude Code Action შეძლებს სკრიპტების შეცდომების პოვნას და დარედაქტირებას პირდაპირ PR-ში.",
+  "tldr_ka": "ახალი ოფიციალური Action რეპოზიტორიაში კოდის განხილვას, ახალი ფუნქციების ჩამატებასა და Issue-ების მართვას ავტომატურად ასრულებს. მუშაობს როგორც პირდაპირი API-ით, ისე Bedrock-ით და Vertex AI-ით.",
+  "details_ka": [
+   "Claude Code Action ავტომატურად ხვდება, რა ამოცანა აქვს: კოდის რევიუ, შეცდომის გასწორება თუ კითხვაზე პასუხი. მას შეუძლია ფაილების მოდიფიცირება, GitHub-ის API-ებთან მუშაობა და დავალების მიმდინარეობის ვიზუალურად ჩვენება ჩექბოქსებით.",
+   "ხელსაწყო მხარს უჭერს ვალიდირებულ JSON აუთფუთებს, რაც საშუალებას გაძლევთ Claude-ის პასუხები ავტომატიზაციის სხვა ეტაპებს მიაბათ. ინსტალაციისთვის ტერმინალში მხოლოდ ბრძანების /install-github-app გაშვებაა საჭირო."
+  ],
+  "term": {
+   "word": "GitHub Action",
+   "def_ka": "GitHub-ის ავტომატიზაციის სერვისი, რომელიც კოდის შენახვისას ან ცვლილებისას ავტომატურად უშვებს სხვადასხვა სკრიპტსა და დავალებას."
+  },
+  "read_seconds": 40,
+  "built_ka": "Anthropic-მა შექმნა GitHub Action, რომელსაც შეუძლია Pull Request-ების შემოწმება, კოდის დაწერა და Issue-ებზე პასუხის გაცემა. ის ავტომატურად ერთვება @claude მონიშვნაზე ან კონკრეტულ ივენთებზე.",
+  "tools": [
+   "Claude Code",
+   "GitHub Actions",
+   "Anthropic API"
+  ],
+  "quote_ka": "ინსტალაციის უმარტივესი გზა ტერმინალიდანვეა: გახსენით claude და გაუშვით /install-github-app.",
+  "steps_ka": [
+   "გახსენით Claude Code ტერმინალში და გაუშვით /install-github-app GitHub App-ის დასაყენებლად.",
+   "დაამატეთ anthropic/claude-code-action თქვენი რეპოზიტორიის GitHub Actions ვორქფლოუში.",
+   "მიუთითეთ API გასაღები ან ქლაუდ პროვაიდერი (Bedrock, Vertex AI) და მონიშნეთ @claude PR-ის კომენტარებში."
+  ]
+ },
+ {
   "id": "10ba719313a0",
   "section": "community",
   "category": "community",
