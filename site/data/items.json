@@ -1,5 +1,51 @@
 [
  {
+  "id": "d00d272b2b99",
+  "section": "community",
+  "category": "community",
+  "topic": "agents",
+  "importance": 6,
+  "big": false,
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "discussion": "",
+  "source": "GitHub Trending",
+  "domain": "github.com",
+  "company": "",
+  "product": "",
+  "version": "",
+  "published": "2026-12-28T00:16:47.097961+04:00",
+  "added": "2026-12-28T00:16:47.097961+04:00",
+  "score": 1925,
+  "title_ka": "AI აგენტებს YouTube-ის, Reddit-ისა და ფორუმების კითხვა ასწავლეს",
+  "title_en": "Panniantong/Agent-Reach",
+  "why_ka": "სტანდარტული ვებ-ძიებით AI ხშირად ვერ ხედავს ვიდეოების სრულ ტექსტს ან ფორუმების კომენტარებს, ეს ინსტრუმენტი კი აგენტს სუფთა, სტრუქტურირებულ მონაცემს აწვდის.",
+  "use_ka": "შეგიძლია Claude-ს დაავალო კონკრეტულ გაჯეტებზე YouTube-ის მიმოხილვების სუბტიტრებისა და Reddit-ის გამოხმაურებების ამოღება, რათა პროდუქტის მინუსები და მომხმარებელთა რეალური აზრი შეაჯამო.",
+  "tldr_ka": "Agent-Reach არის უფასო ხელსაწყო, რომელიც AI-ს YouTube-ის, Reddit-ისა და სხვა რთულად ხელმისაწვდომი წყაროების დამუშავებას ასწავლის. ინტეგრირდება როგორც Claude Code-ში, ისე ჩვეულებრივ Claude-სა და ChatGPT-ში Remote MCP-ის საშუალებით.",
+  "details_ka": [
+   "პროექტი იყენებს Model Context Protocol-ს (MCP), yt-dlp-სა და Jina Reader-ს. AI-ს შეუძლია ბუნებრივი ენით მიღებული დავალებით ამოიღოს YouTube ვიდეოს ტრანსკრიპტი, პოდკასტის აუდიო-ტექსტი ან Reddit-ის პოსტის ყველა კომენტარი.",
+   "ხელმისაწვდომია ლოკალური ვერსიაც (Claude Code, Cursor) და ღრუბლოვანი Remote MCP ბმულიც, რომელიც პირდაპირ Claude Web-ში ან ChatGPT-ის კონექტორებში ჯდება. სისტემა პაროლებს არ ითხოვს და სესიებს მხოლოდ ლოკალურად ინახავს."
+  ],
+  "term": {
+   "word": "Model Context Protocol (MCP)",
+   "def_ka": "სტანდარტული პროტოკოლი, რომლის საშუალებითაც AI მოდელები უსაფრთხოდ უკავშირდებიან გარე მონაცემებს, ხელსაწყოებსა და სერვისებს."
+  },
+  "read_seconds": 40,
+  "built_ka": "შეიქმნა Agent-Reach, ღია კოდის MCP ინსტრუმენტი, რომელიც Claude-სა და ChatGPT-ს საშუალებას აძლევს პირდაპირ წაიკითხონ YouTube-ის სუბტიტრები, Reddit-ის დისკუსიები და სხვა პლატფორმები.",
+  "tools": [
+   "Agent-Reach",
+   "Claude",
+   "ChatGPT",
+   "MCP",
+   "yt-dlp"
+  ],
+  "quote_ka": "დაუკავშირე Agent Reach შენს აგენტს და უთხარი: ამოიღე ამ ვიდეოს სუბტიტრები ან შემიჯამე ფორუმის რეალური შეფასებები.",
+  "steps_ka": [
+   "Claude-ში ან ChatGPT-ში Apps ან Connectors მენიუში დაამატე Remote MCP ბმული: https://agent-reach.ai/mcp/",
+   "გაიარე OAuth ავტორიზაცია და მიეცი წვდომა სასურველ წყაროებზე (YouTube, Reddit)",
+   "ჩათში მისწერე Claude-ს: ამოიღე ამ ტექნიკის მიმოხილვის YouTube სუბტიტრები და შემიჯამე ძირითადი ნაკლოვანებები"
+  ]
+ },
+ {
   "id": "7773ad411618",
   "section": "community",
   "category": "community",
