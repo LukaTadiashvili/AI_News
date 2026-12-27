@@ -1449,10 +1449,10 @@
   "5169a99ac7af": "2026-12-26T23:50:01.693672+04:00"
  },
  "pending_big": [],
- "last_community_fetch": "2026-12-26T23:50:01.693672+04:00",
+ "last_community_fetch": "2026-12-27T15:31:08.070968+04:00",
  "pending_summaries": [],
  "bootstrapped": true,
- "last_digest_date": "2026-12-26",
- "last_digest_at": "2026-12-26T15:22:51.150138+04:00",
+ "last_digest_date": "2026-12-27",
+ "last_digest_at": "2026-12-27T15:31:08.070968+04:00",
  "last_weekly": "2026-W51"
 }
