@@ -1,5 +1,46 @@
 [
  {
+  "id": "cf29b7e4700f",
+  "section": "community",
+  "category": "community",
+  "topic": "video",
+  "importance": 6,
+  "big": false,
+  "url": "https://www.producthunt.com/products/clipstyles",
+  "discussion": "",
+  "source": "Product Hunt",
+  "domain": "producthunt.com",
+  "company": "",
+  "product": "",
+  "version": "",
+  "published": "2026-12-28T11:22:24+00:00",
+  "added": "2026-12-29T17:14:01.919339+04:00",
+  "score": null,
+  "title_ka": "ClipStyles: Claude-ზე მორგებული ვიდეო რედაქტორი Reels-ებისთვის",
+  "title_en": "ClipStyles",
+  "why_ka": "Claude-ის ინტელექტი პირდაპირ ვიდეო მონტაჟს უკავშირდება და მოკლე ფორმატის კონტენტის დამზადებას საგრძნობლად აჩქარებს.",
+  "use_ka": "შეგიძლია შენი პირადი ვიდეო მონტაჟის ჰობისთვის ან ტექნიკის მაღაზიის ახალი გაჯეტების მოკლე Reels-ების სწრაფად დასამონტაჟებლად გამოიყენო.",
+  "tldr_ka": "ClipStyles არის ახალი ინსტრუმენტი, რომელიც Claude-ს ვიდეო რედაქტორად გარდაქმნის. ის მომხმარებელს მზა Reels ვიდეოების მარტივად აწყობაში ეხმარება.",
+  "details_ka": [
+   "ClipStyles ინტეგრირდება Claude-თან და მომხმარებლის მოთხოვნის საფუძველზე ამზადებს დასრულებულ მოკლე ვიდეოებს სოციალური ქსელებისთვის."
+  ],
+  "term": {
+   "word": "Reels",
+   "def_ka": "მოკლე, ვერტიკალური ფორმატის ვიდეოები, რომლებიც ოპტიმიზებულია მობილური ეკრანებისა და სოციალური ქსელებისთვის."
+  },
+  "read_seconds": 35,
+  "built_ka": "შეიქმნა ClipStyles — Claude-ზე დაფუძნებული ვიდეო რედაქტორი, რომელიც ტექსტური მითითებებით მზა ვერტიკალურ Reels ვიდეოებს აგენერირებს.",
+  "tools": [
+   "ClipStyles",
+   "Claude"
+  ],
+  "quote_ka": "",
+  "steps_ka": [
+   "მოძებნე ClipStyles Product Hunt-ზე და გადადი მათ პლატფორმაზე.",
+   "გამოსცადე ხელსაწყო Claude-ის მეშვეობით მოკლე ვიდეო მონახაზის შესაქმნელად."
+  ]
+ },
+ {
   "id": "d00d272b2b99",
   "section": "community",
   "category": "community",
